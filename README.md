@@ -47,7 +47,7 @@ I am currently learning Microsoft Azure data technologies: Data Factory, Azure S
 ## How I build with data
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["Sources<br/>CSV · Excel · APIs"] --> B["Ingestion<br/>Python · pandas"]
     B --> C["Transform<br/>clean · join · aggregate"]
     C --> D["Warehouse<br/>star schema · SCD Type 2"]
@@ -68,7 +68,7 @@ flowchart LR
 ## How I build interfaces
 
 ```mermaid
-flowchart LR
+flowchart TB
     G["Layout<br/>HTML5 · CSS Grid"] --> H["Behaviour<br/>JavaScript · DOM"]
     H --> I["Components<br/>React · Vite · Router"]
     I --> J["Ship<br/>responsive · GitHub Pages"]

@@ -1,15 +1,20 @@
-<h1 align="center">Abanob Ayman Nassif</h1>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A2540,50:0B3D66,100:1E5FA8&height=190&section=header&text=Abanob%20Ayman%20Nassif&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Data%20Engineering%20%C2%B7%20SQL%20%2F%20PL%2FSQL%20%C2%B7%20Front-End&descAlignY=62&descSize=18" width="100%" alt="Abanob Ayman Nassif" />
 
 <p align="center">
-  <b>Computer Science &amp; AI · Data Engineering · Front-End Development</b><br/>
-  Minia, Egypt
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=700&color=7DD3FC&center=true&vCenter=true&width=620&lines=ETL+and+data+pipelines+in+Python;SQL+%26+PL%2FSQL+on+Oracle+and+MySQL;Star+schema+data+warehousing;React+and+JavaScript+front-ends" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=700&color=0B3D66&center=true&vCenter=true&width=620&lines=ETL+and+data+pipelines+in+Python;SQL+%26+PL%2FSQL+on+Oracle+and+MySQL;Star+schema+data+warehousing;React+and+JavaScript+front-ends" alt="ETL and data pipelines in Python, SQL and PL/SQL on Oracle and MySQL, star schema data warehousing, React and JavaScript front-ends" />
+  </picture>
 </p>
 
 <p align="center">
   <a href="mailto:aymanabanob151@gmail.com"><img src="https://img.shields.io/badge/Email-aymanabanob151%40gmail.com-0B3D66?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/abanob-ayman-a108a1344"><img src="https://img.shields.io/badge/LinkedIn-Abanob%20Ayman-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://abanob-ayman.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Live-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://img.shields.io/badge/Minia%2C%20Egypt-38BDF8?style=flat-square&logo=googlemaps&logoColor=white" alt="Minia, Egypt" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B3D66,50:1F6FEB,100:38BDF8&height=3" width="100%" alt="" />
 
 ## About
 
@@ -38,6 +43,46 @@ I am currently learning Microsoft Azure data technologies: Data Factory, Azure S
 <p align="left">
   <img src="https://img.shields.io/badge/Oracle-PL%2FSQL-C74634?style=flat-square" alt="Oracle PL/SQL" />
 </p>
+
+## How I build with data
+
+```mermaid
+flowchart LR
+    A["Sources<br/>CSV · Excel · APIs"] --> B["Ingestion<br/>Python · pandas"]
+    B --> C["Transform<br/>clean · join · aggregate"]
+    C --> D["Warehouse<br/>star schema · SCD Type 2"]
+    D --> E["Analytics<br/>SQL · Matplotlib · Seaborn"]
+    D --> F["Reporting<br/>stored procedures · views"]
+
+    classDef src fill:#0B3D66,stroke:#0B3D66,color:#ffffff
+    classDef proc fill:#1F6FEB,stroke:#1F6FEB,color:#ffffff
+    classDef store fill:#0F766E,stroke:#0F766E,color:#ffffff
+    classDef out fill:#6D28D9,stroke:#6D28D9,color:#ffffff
+
+    class A src
+    class B,C proc
+    class D store
+    class E,F out
+```
+
+## How I build interfaces
+
+```mermaid
+flowchart LR
+    G["Layout<br/>HTML5 · CSS Grid"] --> H["Behaviour<br/>JavaScript · DOM"]
+    H --> I["Components<br/>React · Vite · Router"]
+    I --> J["Ship<br/>responsive · GitHub Pages"]
+
+    classDef ui fill:#0B3D66,stroke:#0B3D66,color:#ffffff
+    classDef js fill:#1F6FEB,stroke:#1F6FEB,color:#ffffff
+    classDef react fill:#0F766E,stroke:#0F766E,color:#ffffff
+    classDef ship fill:#6D28D9,stroke:#6D28D9,color:#ffffff
+
+    class G ui
+    class H js
+    class I react
+    class J ship
+```
 
 ## Projects
 
@@ -110,3 +155,5 @@ B.Sc. Computer Science, Artificial Intelligence track · Expected May 2028
 - Portfolio: [abanob-ayman.github.io/portfolio](https://abanob-ayman.github.io/portfolio/)
 
 Open to internships and junior roles in data engineering, data analysis and front-end development.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E5FA8,50:0B3D66,100:0A2540&height=110&section=footer" width="100%" alt="" />
